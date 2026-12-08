@@ -12,8 +12,8 @@ export default defineConfig({
         name: 'Quick Memo',
         short_name: 'Quick Memo',
         description:
-          'すぐ書ける、シンプルなメモ帳。無料・広告なし・ログイン不要・オフライン対応。A quick, simple notepad — free, no ads, no login, offline.',
-        lang: 'ja',
+          'A quick, simple notepad — free, no ads, no login, offline.',
+        lang: 'en',
         theme_color: '#E09A00',
         background_color: '#FFFBF0',
         display: 'standalone',

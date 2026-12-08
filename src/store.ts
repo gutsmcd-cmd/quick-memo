@@ -23,7 +23,7 @@ const DB_VERSION = 1;
 const NOTES = 'notes';
 const META = 'meta';
 
-const DEFAULTS: Settings = { lastId: null, lang: 'ja', startup: 'last' };
+const DEFAULTS: Settings = { lastId: null, lang: 'en', startup: 'last' };
 
 let db: IDBDatabase | null = null;
 let backend: 'indexeddb' | 'localstorage' = 'indexeddb';
@@ -107,7 +107,7 @@ async function migrate(d: IDBDatabase): Promise<number> {
   if (!settings) {
     ms.put({
       lastId: typeof legacy.data.lastId === 'string' ? legacy.data.lastId : null,
-      lang: legacy.data.lang === 'en' ? 'en' : 'ja',
+      lang: legacy.data.lang === 'ja' ? 'ja' : 'en',
       startup: legacy.data.startup === 'new' ? 'new' : 'last',
     } satisfies Settings, 'settings');
   }

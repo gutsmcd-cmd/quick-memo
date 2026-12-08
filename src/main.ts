@@ -7,7 +7,7 @@ import { load, persist, isQuotaError, requestPersistence, type Note } from './st
 
 interface State { notes: Note[]; lastId: string | null; lang: Lang; startup: 'last' | 'new' }
 
-const st: State = { notes: [], lastId: null, lang: 'ja', startup: 'last' };
+const st: State = { notes: [], lastId: null, lang: 'en', startup: 'last' };
 let t: Dict = dicts[st.lang];
 
 /** True after a failed save, until a later save succeeds. */
