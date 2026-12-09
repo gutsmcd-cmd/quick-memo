@@ -257,7 +257,7 @@ function renderListBody(box: HTMLElement) {
 function exportJSON() {
   const data = { app: 'satto-memo', version: 1, exported: new Date().toISOString(), notes: st.notes };
   const d = new Date();
-  const name = `satto-memo-${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}.json`;
+  const name = `quick-memo-${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}.json`;
   downloadBlob(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }), name);
 }
 function importJSON() {

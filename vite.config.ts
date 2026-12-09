@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        id: '/satto-memo/',
+        id: '/quick-memo/',
         name: 'Quick Memo',
         short_name: 'Quick Memo',
         description:
